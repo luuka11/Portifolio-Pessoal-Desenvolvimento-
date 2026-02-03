@@ -1,0 +1,38 @@
+* {
+    background-color: black;   
+    color: #52057B;
+}
+.cabecalho {
+    text-align: center;
+    text-decoration: none;
+    height: 50%;
+}
+.titulo {
+    text-align: center;
+    text-decoration: none;
+}
+.subtitulo{
+    text-align: center;
+
+}
+.texto{
+    text-align: center;
+    color: white;
+    flex: auto;
+}
+.imagem {
+    width: 300px;
+    display: block;
+    margin: auto;
+}
+.contatos {
+    text-align: center;
+}
+.contatos li {
+    list-style: none;
+    color: white;
+}
+.footer {
+    text-align: center;
+    padding: 20rem;
+}
